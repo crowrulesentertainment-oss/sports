@@ -1,0 +1,36 @@
+/* CrowRules Sports 2027 — homepage experience */
+.home-quicknav{display:flex;gap:9px;overflow-x:auto;padding:14px 0 4px;scrollbar-width:thin}
+.home-quicknav a{flex:0 0 auto;border:1px solid var(--line);background:#111722;padding:10px 15px;font-size:10px;font-weight:900;letter-spacing:1px;text-transform:uppercase;color:#dce1e8}
+.home-quicknav a:hover{border-color:var(--hot);background:#35131d}
+.home-section{padding:48px 0}
+.home-section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:20px}
+.home-section-head h2{font:900 clamp(32px,5vw,48px)/.95 'Barlow Condensed';margin:7px 0}
+.home-section-head p{max-width:500px;color:var(--muted);font-size:12px;margin:0}
+.home-sport-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.home-sport{min-height:190px;position:relative;overflow:hidden;border:1px solid var(--line);display:flex;align-items:end;background:#121722}
+.home-sport:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#05070bf2 0%,#05070b18 90%);z-index:1}
+.home-sport img{position:absolute;width:100%;height:100%;object-fit:cover;inset:0;transition:transform .45s}
+.home-sport:hover img{transform:scale(1.06)}
+.home-sport-copy{position:relative;z-index:2;padding:17px}
+.home-sport-copy span{font-size:9px;color:var(--gold);font-weight:900;letter-spacing:1.7px}
+.home-sport-copy h3{font:900 28px/.95 'Barlow Condensed';margin:5px 0}
+.home-sport-copy p{font-size:10px;color:#c5ccd5;margin:0}
+.home-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.home-feature{padding:23px;background:linear-gradient(145deg,#171e2a,#0d1118);border:1px solid var(--line);min-height:175px}
+.home-feature .feature-icon{font-size:25px;color:var(--gold)}
+.home-feature h3{font:900 26px 'Barlow Condensed';margin:9px 0 5px}
+.home-feature p{font-size:12px;color:var(--muted);margin:0 0 14px}
+.home-feature a,.home-show a{font-size:10px;font-weight:900;color:var(--gold);letter-spacing:1px}
+.home-show-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.home-show{min-height:215px;position:relative;display:flex;align-items:end;overflow:hidden;border:1px solid var(--line);background:#151b25}
+.home-show img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.home-show:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#07090ef5,#07090e18 90%)}
+.home-show-copy{position:relative;z-index:1;padding:18px}
+.home-show-copy h3{font:900 29px 'Barlow Condensed';margin:5px 0}
+.home-show-copy p{font-size:11px;color:#c7ced8;margin:0 0 10px}
+.home-data-note{font-size:11px;color:var(--muted);border-left:2px solid var(--gold);padding:10px 13px;background:#d4ae650c;margin-top:14px}
+.home-final-cta{padding:35px;background:linear-gradient(110deg,#3b111d,#151923 70%);border:1px solid #c5283d66;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.home-final-cta h2{font:900 clamp(30px,5vw,48px)/.95 'Barlow Condensed';margin:8px 0}
+.home-final-cta p{color:#c8ced8;font-size:12px;max-width:560px}
+@media(max-width:850px){.home-sport-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-feature-grid,.home-show-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.home-section{padding:34px 0}.home-section-head{display:block}.home-feature-grid,.home-show-grid{grid-template-columns:1fr}.home-sport{min-height:160px}.home-final-cta{display:block}.home-final-cta .btn-red{display:inline-block;margin-top:10px}}
